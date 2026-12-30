@@ -8,11 +8,13 @@ If you are interested in changing how fandom names are displayed in Calibre (com
 For example, here is a picture of the fandoms tagged for a particular story.
 
 <img src="_attachments/Introduction-01.png" width="800">
-
+<br>
+<br>
 My personal preference is that instead of 13 different fandoms that are all part of the Marvel universe, I would rather display in Calibre just 1 instance of “Marvel” or “MCU”. Your personal preference may instead be to split these 13 tags into “Marvel (Movies)” and “Marvel (TV)”. No matter your preference, displaying only 1 or 2 fandom tags, instead of 13, makes for a much cleaner look in Calibre.
 
 If you are interested in this, hopefully this guide is for you.
-
+<br>
+<br>
 **Prerequisite**: You must have Calibre installed. You must have the FanFicFare (hereafter FFF) plugin installed. You must be able to download stories from AO3. It doesn’t matter if you are using the browser cache method or the camoufox method. But you must already be setup and able to download stories from AO3.
 
 > Note: See the guide by wordsandpics if you need help installing Calibre and FanFicFare (FFF) and enabling the Camoufox method. [https://wordsandpics.github.io/fff-basics-tutorial](https://wordsandpics.github.io/fff-basics-tutorial).
