@@ -19,7 +19,7 @@ If you are interested in this, hopefully this guide is for you.
 
 Also, if you have not done so, I recommend the following setting. Open the Configure FFF settings and on the first tab, “Basic”, under “GUI options” make sure the box for “FanficFare button opens menu?” is CHECKED.
 <br>
-<img align="center" src="_attachments/Introduction-02.png" width="50%"/>
+<img src="_attachments/Introduction-02.png" width="50%" />
 <br>
 <br>
 <br>
