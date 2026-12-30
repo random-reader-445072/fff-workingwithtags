@@ -1,12 +1,12 @@
-Home: Introduction [Introduction](../Index.md)
+Home: Introduction [Introduction](../index.md)
 
-First: [First, The Starting Point](../Chapters/First, The starting point.md)
+First: [First, The starting point](First-starting point.md)
 
-Second: A few basics [Second](./Second, A few basics.md)
+Second: [Second, A few basics](Second-basics.md)
 
-Third: Saving all AO3 metadata to Calibre
+Third: [Third, Saving all AO3 metadata to Calibre](Third-AO3metadata.md)
 
-Fourth: What do we want to see?
+Fourth: [Fourth, What do we want to see?](Fourth-see.md)
 
 Fifth: Custom columns for Words, Chapters, Status, and Dates
 
