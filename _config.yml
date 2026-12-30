@@ -7,9 +7,10 @@ baseurl: "/fff-workingwithtags"
 url: "https://random-reader-445072.github.io"
 
 markdown: kramdown
+permalink: /:title
+highlighter: rouge
 
-include:
- - _attachments
+include: ["_attachments"]
  
 exclude:
  - README.md
