@@ -1,3 +1,4 @@
+# Second, A few basics
 
 I want to touch on how to do a few things. Some of these will be used several times so I feel like it made sense to discuss them up front.
 
@@ -7,7 +8,7 @@ We will be creating custom columns on almost every step. To create a custom colu
 
 This is the window that will open to create a column.
 
-![[Second-01-createcolumn.png]]
+<p align="center"><img src="../_attachments/Second-01-createcolumn.png" /></p>
 
 For every custom column that you create, you will have to add a lookup name, a column heading, and choose the column type. Depending on the column type, you may have to enter other data also.
 
@@ -28,11 +29,11 @@ There will be a few times we will need to access the Configure FFF UI. Mostly to
 
 If you checked the box in Configure FFF in the intro for “FanFicFare button opens menu?” then to access Configure FFF, click on the FanFicFare button in the Calibre menu and from the drop-down list, choose “Configure FanFicFare”.
 
-![[Second-02-configFFF.png]]
+<p align="center"><img src="../_attachments/Second-02-configFFF.png" /></p>
 
 If you did not previously check the box for the “FanFicFare button opens menu?” option, then there will be a down arrow on the side of the FanFicFare button. When you click on the down arrow, you can then select “Configure FanFicFare”.
 
-![[Second-03-alt-configFFF.png]]
+<p align="center"><img src="../_attachments/Second-03-alt-configFFF.png" /></p>
 
 
 ## Personal.ini
@@ -45,7 +46,7 @@ Within the sections there are settings that allow us to process the metadata fro
 
 Some of the settings will support multiple lines. The example settings custom_columns_settings: and replace_metadata: will support multiple lines. Each line that goes with that setting will be indented by a space.
 
-![[Second-04-personal.ini.png]]
+<p align="center"><img src="../_attachments/Second-04-personal.ini.png" /></p>
 
 We will be adding data here multiple times. Almost all entries will be to the [archiveofourown.org] section since the focus of this guide is AO3.
 
@@ -60,7 +61,7 @@ Though we will be adding multiple columns, there are a few columns (both default
 
 To hide a column, you can right click on the column header (the name of the column at the top) and choose “Hide column [name]”. Or, you can go to the Add your own columns dialog and view the list of columns. For each column, on the left side of the line there is a checkbox which indicates whether the column is displayed or not.
 
-![[Second-04-hidecolumns.png]]
+<p align="center"><img src="../_attachments/Second-04-hidecolumns.png" /></p>
 
 
 ## Tweaking book details view
@@ -71,6 +72,6 @@ To do this, click on the Preferences button and choose the “Look & feel” til
 
 When the “Look & feel” window opens, on the left side, choose the “Book details” section.
 
-![[Second-05-bookdetails.png]]
+<p align="center"><img src="../_attachments/Second-05-bookdetails.png" /></p>
 
 In the middle column, in the “Select displayed metadata” area, you can check or uncheck the boxes for the items you wish to see or hide in the book details view.
