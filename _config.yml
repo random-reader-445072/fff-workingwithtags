@@ -2,3 +2,17 @@ theme: minima
 title: Manipulating AO3 tags into Custom Columns
 description: Using FanFicFare and Calibre with AO3
 author: random-reader-445072
+
+plugins:
+ - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+ - CONTRIBUTING.md
+ - README.md
+ - LICENSE.md
+ - COPYING.md
+ - CODE_OF_CONDUCT.md
+ - ISSUE_TEMPLATE.md
+ - PULL_REQUEST_TEMPLATE.md
