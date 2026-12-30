@@ -6,9 +6,6 @@ Recently I’ve chimed in on a few questions at reddit.com/r/Calibre about using
 If you are interested in changing how fandom names are displayed in Calibre (combining fandoms into one name or creating short names or nicknames for fandoms) along with some other column options, then I hope you will find this document helpful.
 
 For example, here is a picture of the fandoms tagged for a particular story.
-![Introduction-01|600](_attachments/Introduction-01.png)
-
-Or try
 
 <img src="_attachments/Introduction-01.png" width="800">
 
@@ -21,9 +18,10 @@ If you are interested in this, hopefully this guide is for you.
 > Note: See the guide by wordsandpics if you need help installing Calibre and FanFicFare (FFF) and enabling the Camoufox method. [https://wordsandpics.github.io/fff-basics-tutorial](https://wordsandpics.github.io/fff-basics-tutorial).
 
 Also, if you have not done so, I recommend the following setting. Open the Configure FFF settings and on the first tab, “Basic”, under “GUI options” make sure the box for “FanficFare button opens menu?” is CHECKED.
-![[Introduction-02.png]]
-
-
+<img src="_attachments/Introduction-02.png">
+<br>
+<br>
+<br>
 **Reminder: This is all specific to <u>AO3 (Archive of Our Own)</u>.**
 
 Note 1: There are **other ways** to accomplish some, if not all, of these things. There are custom columns that can be set to calculate their value from other columns using code. I do not know how to do that. This is the way I got started and it is working for me.
