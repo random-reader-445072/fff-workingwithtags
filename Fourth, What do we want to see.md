@@ -1,0 +1,7 @@
+Having all the metadata accessible in Calibre is great! We can do things! But the data in the \#fffmeta column can be hard to parse. All of it is wrapped in html tags.
+
+Luckily, we can view the data in the book after the download. If you open the story in the Calibre viewer, it will open to a default titlepage.
+
+![[Fourth-01-summary.png]]
+
+Each set of data has a label, ie. “Language” and a value, ie. “English”. Using this view, we can decide which data we would like to see in our columns.
