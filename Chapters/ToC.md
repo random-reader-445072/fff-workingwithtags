@@ -1,6 +1,8 @@
-First: The starting point
+Home: Introduction [Introduction](../index.md)
 
-Second: A few basics
+First: The starting point [First](./First, The starting point.md)
+
+Second: A few basics [Second](./Second, A few basics.md)
 
 Third: Saving all AO3 metadata to Calibre
 
