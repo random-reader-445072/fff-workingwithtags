@@ -32,8 +32,5 @@ Note 1: There are **other ways** to accomplish some, if not all, of these things
 
 Note 2: I use Windows 11 and my Calibre version at this time is 9.19.
 
-TEST IMAGE - MD
-![Intro-01](./_attachments/Introduction-01.png)
-
-TEST IMAGE - html double dot
-<p align="center"><img src="../_attachments/Introduction-01.png" width="800" /></p>
+TEST IMAGE - MD - double dot
+![Intro-01](../_attachments/Introduction-01.png)
