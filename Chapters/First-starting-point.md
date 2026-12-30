@@ -1,8 +1,9 @@
+## First, The starting point
+
 Just to get us off on the right foot, let’s look at the starting point. I am starting with a new empty library.
 
 The FFF personal.ini is also mostly empty with the exception of lines necessary for Camoufox. (If you are following this guide in an existing library, you may already have entries in your personal.ini. That is fine. Just use these pictures as reference or comparison.)
-
-![[First-01-personal.ini.png|480]]
+<p align="center"><img src="./_attachments/First-01-personal.ini.png" width="480" /></p>
 
 I suggest having the “keep_in_order” lines present. The custom column and replace metadata lines will be discussed in this guide.
 
