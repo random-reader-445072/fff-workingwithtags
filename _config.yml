@@ -16,3 +16,9 @@ exclude:
  - .github
  - _posts
  
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: false
