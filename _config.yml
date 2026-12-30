@@ -9,7 +9,7 @@ url: "https://random-reader-445072.github.io"
 markdown: kramdown
 
 include:
- - "_attachments"
+ - _attachments
  
 exclude:
  - README.md
