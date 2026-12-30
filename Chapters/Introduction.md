@@ -19,7 +19,8 @@ If you are interested in this, hopefully this guide is for you.
 
 Also, if you have not done so, I recommend the following setting. Open the Configure FFF settings and on the first tab, “Basic”, under “GUI options” make sure the box for “FanficFare button opens menu?” is CHECKED.
 <p align="center"><img src="../_attachments/Introduction-02.png" width="50%" /></p>
-<br>
+<br><br>
+
 **Reminder: This is all specific to <u>AO3 (Archive of Our Own)</u>.**
 
 Note 1: There are **other ways** to accomplish some, if not all, of these things. There are custom columns that can be set to calculate their value from other columns using code. I do not know how to do that. This is the way I got started and it is working for me.
