@@ -7,6 +7,9 @@ baseurl: "/fff-workingwithtags"
 url: "https://random-reader-445072.github.io"
 theme: minima
 
+include:
+ - "_attachments"
+ 
 exclude:
  - README.md
  - .github
