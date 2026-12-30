@@ -18,7 +18,8 @@ If you are interested in this, hopefully this guide is for you.
 > Note: See the guide by wordsandpics if you need help installing Calibre and FanFicFare (FFF) and enabling the Camoufox method. [https://wordsandpics.github.io/fff-basics-tutorial](https://wordsandpics.github.io/fff-basics-tutorial).
 
 Also, if you have not done so, I recommend the following setting. Open the Configure FFF settings and on the first tab, “Basic”, under “GUI options” make sure the box for “FanficFare button opens menu?” is CHECKED.
-<img align="center" src="_attachments/Introduction-02.png" width="33%"/>
+<br>
+<img align="center" src="_attachments/Introduction-02.png" width="50%"/>
 <br>
 <br>
 <br>
