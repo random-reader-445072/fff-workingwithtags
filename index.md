@@ -33,7 +33,7 @@ Note 1: There are **other ways** to accomplish some, if not all, of these things
 Note 2: I use Windows 11 and my Calibre version at this time is 9.19.
 
 TEST IMAGE - MD - double dot
-![Intro-01](../_attachments/Introduction-01.png)
+![Intro-01](/../_attachments/Introduction-01.png)
 
 TEST IMAGE - MD - full link
 ![Intro-01](github.com/random-reader-445072/fff-workingwithtags/_attachments/Introduction-01.png)
