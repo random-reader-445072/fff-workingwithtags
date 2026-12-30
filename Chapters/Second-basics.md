@@ -61,7 +61,7 @@ Though we will be adding multiple columns, there are a few columns (both default
 
 To hide a column, you can right click on the column header (the name of the column at the top) and choose “Hide column [name]”. Or, you can go to the Add your own columns dialog and view the list of columns. For each column, on the left side of the line there is a checkbox which indicates whether the column is displayed or not.
 
-<p align="center"><img src="../_attachments/Second-04-hidecolumns.png" /></p>
+<p align="center"><img src="../_attachments/Second-05-hidecolumns.png" /></p>
 
 
 ## Tweaking book details view
@@ -72,6 +72,6 @@ To do this, click on the Preferences button and choose the “Look & feel” til
 
 When the “Look & feel” window opens, on the left side, choose the “Book details” section.
 
-<p align="center"><img src="../_attachments/Second-05-bookdetails.png" /></p>
+<p align="center"><img src="../_attachments/Second-06-bookdetails.png" /></p>
 
 In the middle column, in the “Select displayed metadata” area, you can check or uncheck the boxes for the items you wish to see or hide in the book details view.
