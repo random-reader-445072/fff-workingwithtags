@@ -1,6 +1,6 @@
-Home: Introduction [Introduction](../index.md)
+Home: Introduction [Introduction](../Index.md)
 
-First: The starting point [First](./First, The starting point.md)
+First: [First, The Starting Point](../Chapters/First, The starting point.md)
 
 Second: A few basics [Second](./Second, A few basics.md)
 
