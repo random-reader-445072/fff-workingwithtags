@@ -2,6 +2,6 @@ Having all the metadata accessible in Calibre is great! We can do things! But th
 
 Luckily, we can view the data in the book after the download. If you open the story in the Calibre viewer, it will open to a default titlepage.
 
-![[Fourth-01-summary.png]]
+<p align="center"><img src="../_attachments/Fourth-01-summary.png" /></p>
 
 Each set of data has a label, ie. “Language” and a value, ie. “English”. Using this view, we can decide which data we would like to see in our columns.
