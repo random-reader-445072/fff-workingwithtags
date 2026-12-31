@@ -54,6 +54,8 @@ These lines are a version of regular expressions, regex. Regex searches for patt
 ><br>
 >There are other operators that can be used. You can choose to search for “Harry Potter” anywhere in a string instead of at the start. But for many of the fandom tags on AO3, the beginning of the string is predictable. Not always, as an author might make a typo, or skip capitalization, etc. But many of them are predictable.
 <br><br>
+
+
 Depending on how many fandoms you read in, and how many fandom names you want to change, you could end up with quite a lot of entries. And just when you think you have them locked down, you will always find a story where the author surprises you with a new variation, lack of capitalization, or just typos!
 
 ### Other expression options
