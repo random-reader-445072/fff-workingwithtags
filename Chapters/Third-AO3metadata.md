@@ -7,7 +7,7 @@ Create a custom column to hold the metadata. In my example, I use “fffmeta” 
 
 The column type should be: “Long text, like comments, not shown in the Tag browser”. Set “Interpret this column as:” to “Plain text”.
 
-![[Third-01-fffmeta.png]]
+<p align="center"><img src="../_attachments/Third-01-fffmeta.png" /></p>
 
 **Step 2**: Configure FFF (FanFicFare) to write to the \#fffmeta custom column
 
@@ -15,7 +15,7 @@ Now that we created the custom column to hold the AO3 metadata, we need to tell 
 
 Look at the bottom of the page for the following section and make sure the box for “Allow custom_columns_settings from personal.ini to override” is CHECKED. Also, set the “Saved Metadata Column:” to the name of the \#fffmeta column. If you chose a different name, make sure to select whatever name that was.
 
-![[Third-02-fffmeta-in-fff.png]]
+<p align="center"><img src="../_attachments/Third-02-fffmeta-in-fff.png" /></p>
 
 **Step 3**: Updating fields from the saved metadata
 
@@ -25,13 +25,13 @@ For <u>stories that you have downloaded previously, before creating the fffmeta 
 
 In the new window that opens, titled “Update Existing List”, change the “Update Mode:” to “Update Calibre Metadata from Web Site”. FFF will contact AO3 and download just the metadata which will be saved to the \#fffmeta column.
 
-![[Third-03-update.png]]
+<p align="center"><img src="../_attachments/Third-03-update.png" /></p>
 
 After the \#fffmeta column is added, it will initially display in your Calibre view. However, it is not truly useful in the column view (as it holds so much text). This is one of the columns that I do hide.
 
 Even though the column is hidden from view, it still exists and the AO3 data will still be sent to it for our use.
 
-![[Third-04-fffmeta-in-calibre-view.png]]
+<p align="center"><img src="../_attachments/Third-04-fffmeta-in-calibre-view.png" /></p>
 
 Now, that we are able to save the AO3 metadata for each book we can proceed to customizing our display columns.
 
@@ -39,12 +39,12 @@ Note: I also hide the \#fffmeta column from the book details view. See above on 
 
 The data is still viewable in the book record. Right click on the story and choose “Edit metadata > Edit metadata individually”. When the book record opens, click on the “Custom metadata” tab. The \#fffmeta column and the contents will be there.
 
-![[Third-05-fffmeta-code.png]]
+<p align="center"><img src="../_attachments/Third-05-fffmeta-code.png" /></p>
 
 ## Going forward
 
 For <u>stories where the \#fffmeta has now been downloaded</u>, as you make changes in this guide, adding the custom columns, you will need to follow the same initial step of clicking on the FFF button and choosing “Update existing fanfiction book”. This time you will change the “Update Mode” to “Update Calibre Metadata from Saved Metadata Column.”
 
-![[Third-06-update-column.png]]
+<p align="center"><img src="../_attachments/Third-06-update-column.png" /></p>
 
 The book will update and process the changes based on your configuration changes. Examples of this later.
