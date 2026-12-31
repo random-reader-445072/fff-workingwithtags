@@ -45,15 +45,15 @@ For each fandom we want to rename, we will add a line to the personal.ini. In th
 These lines are a version of regular expressions, regex. Regex searches for pattern matches using sequences of characters. In these lines, we are saying that for our data value of fff_shortfan, search for a string that starts with “Percy Jackson” followed by any characters, and replace that string with our defined value.
 
 >**Information**: Let’s talk a minute about the contents of these strings. What does the “\^” and the “\.\*\$” do? Why are they there?
-<br>
+><br>
 >The “^” indicates the start of a string. We are telling FFF that we are looking for a category that literally starts with “Harry Potter”. Exactly. Including capitalization.
-<br>
+><br>
 >The “.*” indicates that after our initial string we are looking for any character (except a line end) repeated any number of times. After the string “Harry Potter” we might have 1 character or we might have 100 characters, of any kind, and we would still match any category that starts with “Harry Potter”.
-<br>
+><br>
 >The $ is an end of string marker.
-<br>
+><br>
 >There are other operators that can be used. You can choose to search for “Harry Potter” anywhere in a string instead of at the start. But for many of the fandom tags on AO3, the beginning of the string is predictable. Not always, as an author might make a typo, or skip capitalization, etc. But many of them are predictable.
-
+<br><br>
 Depending on how many fandoms you read in, and how many fandom names you want to change, you could end up with quite a lot of entries. And just when you think you have them locked down, you will always find a story where the author surprises you with a new variation, lack of capitalization, or just typos!
 
 ### Other expression options
