@@ -138,7 +138,7 @@ Finally, to match the final entry, Sunrise on the Reaping, use: fff_shortfan=>\^
 
 Here’s where the replace_metadata: currently stands:
 
-<p align="center"><img src="../_attachments/Seventh09-repmeta.png" /></p>
+<p align="center"><img src="../_attachments/Seventh-09-repmeta.png" /></p>
 
 > (NOTE: Lines that begin with ## are comment lines. These allow you to make notes for yourself.)
 
