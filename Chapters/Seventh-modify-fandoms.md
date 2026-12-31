@@ -4,7 +4,7 @@ Now we get to the most complicated parts. That of actually setting up the person
 
 I am using a lookup name of col_shortfandom with a column heading of “Short Fandom Names” and a column type of: Comma separated text, like tags… This is the column that will hold our modified names.
 
-![[Seventh-01-customcolumn.png]]
+<p align="center"><img src="../_attachments/Seventh-01-customcolumn.png" /></p>
 
 ## Setting up a data field in the personal.ini
 
@@ -15,11 +15,11 @@ We need to create and define a new data field. The name of this data field is us
 Add the following lines to the personal.ini under the [archiveofourown.org] section.
 
 1.    Create or add to the “add_to_extra_valid_entries:” setting. Note that a comma is necessary in front of the first entry.
-![[Seventh-02-personalini.png]]
+<p align="center"><img src="../_attachments/Seventh-02-personalini.png" /></p>
 2.    Add the following lines to define that fff_shortfan will contain “fandoms” data.
-![[Seventh-03-personalini.png]]
+<p align="center"><img src="../_attachments/Seventh-03-personalini.png" /></p>
 3.    Add a line for fff_shortfan to the custom_columns_settings: lines. This tells FFF to send the data to the custom column we created. Note it goes under the (optional) chapter entry from above and remains indented by one space. (If you opted not to do the chapter x/y option, then fff_shortfan will be your first entry here.)
-![[Seventh-04-custcolumnset.png]]
+<p align="center"><img src="../_attachments/Seventh-04-custcolumnset.png" /></p>
 
 **Reminder:** Please verify that your personal.ini has the 5 “keep_in_order” lines noted as <font color="#ff0000">IMPORTANT</font> back in the second section entry about the personal.ini.
 
@@ -38,7 +38,7 @@ Now we get to the fun part. Renaming fandoms. For example:
 
 
 For each fandom we want to rename, we will add a line to the personal.ini. In the [archiveofourown.org] section, we will have a line “replace_metadata:” followed by the lines to manipulate fandom names.
-![[Seventh-05-repmetapi.png]]
+<p align="center"><img src="../_attachments/Seventh-05-repmetapi.png" /></p>
 
 > Note: the 2nd line has a space at the start. That is because it is a sub-line or part of the replace_metadata: function. Any of the lines for changing the fandom names in this and subsequent examples must have that space at the beginning of the line.
 
@@ -71,11 +71,11 @@ There is an option to search for “Marvel” anywhere in a string. In such a ca
 Not so fast.
 
 The problem is that depending on your other fandoms, if the string “Marvel” is found, it might change the tag to MCU when it is not part of MCU. For example, what if you read in “The Marvelous Mrs. Maisel (TV)” fandom. If you search on the string “Marvel” anywhere in the tag, instead of only the beginning, you might inadvertently change “The Marvelous Mrs. Maisel (TV)” to “Marvel Cinematic Universe”. Oops!
-![[Seventh-06-Marvel-test.png]]
+<p align="center"><img src="../_attachments/Seventh-06-Marvel-test.png" /></p>
 
 An alternative in the case of Marvel is to use 2 lines; both our normal line for anything that starts with “Marvel”, along with a line that searches for “(Marvel” anywhere in the string.
 
-![[Seventh-07-regex.png]]
+<p align="center"><img src="../_attachments/Seventh-07-regex.png" /></p>
 
 The first line will match any fandom tags that start with the word Marvel. The second line will match any fandom tags that contain (Marvel. The opening parenthesis helps us in this case because few (if any) other fandoms will have a parenthesis with the word Marvel (or any word starting with Marvel).
 
@@ -107,7 +107,7 @@ The [Cc] specifies that either character is acceptable in that location. Likewis
 ### Combining multiple fandom names into one
 
 Let’s look at a Star Wars story. On AO3, there are 4 different fandom names, but all of them begin with the string “Star Wars”.
-![[Seventh-08-starwarsraw.png]]
+<p align="center"><img src="../_attachments/Seventh-08-starwarsraw.png" /></p>
 
 My preference is to combine them all into just one entry of “Star Wars”. To do so, add the line fff_shortfan=>\^Star Wars\.\*\$=>Star Wars to the replace_metadata: area.
 
@@ -138,11 +138,11 @@ Finally, to match the final entry, Sunrise on the Reaping, use: fff_shortfan=>\^
 
 Here’s where the replace_metadata: currently stands:
 
-![[Seventh09-repmeta.png]]
+<p align="center"><img src="../_attachments/Seventh09-repmeta.png" /></p>
 
 > (NOTE: Lines that begin with ## are comment lines. These allow you to make notes for yourself.)
 
 After downloading a new story or updating an existing story from the saved metadata, here’s how things are looking so far!
-![[Seventh-10-currentview.png]]
+<p align="center"><img src="../_attachments/Seventh-10-currentview.png" /></p>
 
 As I mentioned earlier, I often hide the AO3 fandoms column (#col_ao3_fandoms) since the short names column is much cleaner/simpler/nicer to view!
