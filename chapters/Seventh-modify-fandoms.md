@@ -150,3 +150,8 @@ After downloading a new story or updating an existing story from the saved metad
 <p align="center"><img src="../_attachments/Seventh-10-currentview.png" /></p>
 
 As I mentioned earlier, I often hide the AO3 fandoms column (#col_ao3_fandoms) since the short names column is much cleaner/simpler/nicer to view!
+
+
+<hr class="colored-rule">
+
+[Previous](Sixth-fandom-columns.md) | [Table of Contents](ToC.md) | [Next](Eighth-ships.md)
