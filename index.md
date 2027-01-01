@@ -17,4 +17,4 @@ If you answered yes to any of those questions, this guide might be for you.
 
 If you need help with any of that, please start with the guide by wordsandpics here: https://wordsandpics.github.io/fff-basics-tutorial/
 
-Then, continue to the [Introduction](./Chapters/intro.md)
+Then, continue to the [Introduction](./chapters/intro.md)
