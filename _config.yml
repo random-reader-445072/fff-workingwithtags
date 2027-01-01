@@ -13,7 +13,6 @@ highlighter: rouge
 include: ["_attachments"]
  
 exclude:
- - README.md
  - .github
  - _posts
  
