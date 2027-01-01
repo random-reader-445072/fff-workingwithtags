@@ -1,7 +1,7 @@
 
 # Manipulating AO3 tags into custom columns with FanFicFare in Calibre
 
-Recently I’ve chimed in on a few questions at reddit.com/r/Calibre about using tags to create new columns. I tried to answer where I could and then I started drafting a guide on the topic. In doing so, I did more testing and made changes to my own process. Therefore, this is my 2nd major attempt at pulling all this information together!
+Recently I’ve chimed in on a few questions at reddit.com/r/Calibre about using tags to create new columns. I tried to answer where I could and then I started drafting a guide on the topic. In doing so, I did more testing and made changes to my own process. Therefore, this is my <s>2nd</s> 3rd? 4th? major attempt at pulling all this information together! (Originally, a word document; now trying markdown for public access here on github!)
 
 If you are interested in changing how fandom names are displayed in Calibre (combining fandoms into one name or creating short names or nicknames for fandoms) along with some other column options, then I hope you will find this document helpful.
 
