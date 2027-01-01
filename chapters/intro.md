@@ -35,3 +35,6 @@ Also, if you have not done so, I recommend the following setting. Open the Confi
 Note 1: There are **other ways** to accomplish some, if not all, of these things. There are custom columns that can be set to calculate their value from other columns using code. I do not know how to do that. This is the way I got started and it is working for me.
 
 Note 2: I use Windows 11 and my Calibre version at this time is 9.19.
+
+<hr class="colored-rule">
+[Table of Contents](ToC.md) | [Next](First-starting-point.md)
