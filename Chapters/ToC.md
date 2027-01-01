@@ -21,4 +21,6 @@
 [Appendix](Appendix.md)
 <br>  The personal.ini as of the end of this guide, with a little extra
 <br>  More replace_metadata samples
+
+[Appendix 2](Appendix2.md)
 <br>  Links to the other guides
