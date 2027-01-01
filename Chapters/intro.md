@@ -1,8 +1,3 @@
----
-layout: page
-title: "Introduction, Manipulating AO3 tags"
-permalink: /:basename
----
 
 # Manipulating AO3 tags into custom columns with FanFicFare in Calibre
 
