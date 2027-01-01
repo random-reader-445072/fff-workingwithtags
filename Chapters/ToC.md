@@ -1,4 +1,4 @@
-[Introduction](../index.md)
+[Introduction](intro.md)
 
 [First, The starting point](First-starting-point.md)
 
