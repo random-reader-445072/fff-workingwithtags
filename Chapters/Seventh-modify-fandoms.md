@@ -1,3 +1,5 @@
+# Seventh, Modifying the fandom names...renaming and combining
+
 Now we get to the most complicated parts. That of actually setting up the personal.ini to start modifying the fandom names.
 
 ## Create another custom column
