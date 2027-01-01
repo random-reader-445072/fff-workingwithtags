@@ -1,56 +1,46 @@
 ### The personal.ini as of the end of this guide
 
-[defaults]
-
-use_camoufox:true
-
+[defaults]<br>
+use_camoufox:true<br>
 do_camoufox_warmup:true
-
-
+<br>
+<br>
 [epub]
-
-[archiveofourown.org]
-
-\## Camoufox settings
-
-username:xxxxxxxx
-
-password:yyyyyyyy
-
-always_login:true
-
-is_adult:true
-
-slow_down_sleep_time:4
-
-
-\## extra_valid_entries
-
-\## I prefer to remove some from the default
-\## I don't really care about the kudos, hits, bookmarks, etc.
-\## removed kudos, hits, bookmarks, collections, collectionsURL,
-\## collectionsHTML, bookmarked, bookmarktags, bookmarksummary,
-\## bookmarkprivate, bookmarkrec, subscribed, markedforlater,
-\## restricted
+<br><br>
+[archiveofourown.org]<br>
+\## Camoufox settings<br>
+username:xxxxxxxx<br>
+password:yyyyyyyy<br>
+always_login:true<br>
+is_adult:true<br>
+slow_down_sleep_time:4<br>
+<br>
+\## extra_valid_entries<br>
+\## I prefer to remove some from the default<br>
+\## I don't really care about the kudos, hits, bookmarks, etc.<br>
+\## removed kudos, hits, bookmarks, collections, collectionsURL,<br>
+\## collectionsHTML, bookmarked, bookmarktags, bookmarksummary,<br>
+\## bookmarkprivate, bookmarkrec, subscribed, markedforlater,<br>
+\## restricted<br>
 extra_valid_entries:fandoms, freeformtags, freefromtags, ao3categories, chapterslashtotal, chapterstotal, byline, subscribed, markedforlater, restricted, series00, series01, series02, series03, series00Url, series01Url, series02Url, series03Url, series00HTML, series01HTML, series02HTML, series03HTML
-
-\## AO3 allows users to archive stories they didn't write in certain
-\## cases.  These are indicated by showing a byline such as:
-\## 'Orig Author [archived by Archivist Author]'
-\## If use_archived_author is set true (and there's only one author
-\## listed), author will be set to 'Orig Author' instead of 'Archivist
-\## Author'.  authorUrl will still point to the Archivist Author's page.
-use_archived_author:true
-
-\## CUSTOM COLUMNS SETTINGS
-custom_columns_settings:
- chapterslashtotal=>#col_chapters
- fff_shortfan=>#col_shortfandom
- "No romantic pairings"=>#col_romantic
- fff_romantic=>#col_romantic
- fff_platonic=>#col_platonic
- "No main pair"=>#col_mainship
- fff_mainship=>#col_mainship
+<br><br>
+\## AO3 allows users to archive stories they didn't write in certain<br>
+\## cases.  These are indicated by showing a byline such as:<br>
+\## 'Orig Author [archived by Archivist Author]'<br>
+\## If use_archived_author is set true (and there's only one author<br>
+\## listed), author will be set to 'Orig Author' instead of 'Archivist<br>
+\## Author'.  authorUrl will still point to the Archivist Author's page.<br>
+use_archived_author:true<br>
+<br>
+\## CUSTOM COLUMNS SETTINGS<br>
+custom_columns_settings:<br>
+ chapterslashtotal=>#col_chapters<br>
+ fff_shortfan=>#col_shortfandom<br>
+ "No romantic pairings"=>#col_romantic<br>
+ fff_romantic=>#col_romantic<br>
+ fff_platonic=>#col_platonic<br>
+ "No main pair"=>#col_mainship<br>
+ fff_mainship=>#col_mainship<br>
 
 \## keep values in order for the titlepage
 keep_in_order_characters:true
