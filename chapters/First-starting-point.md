@@ -24,3 +24,8 @@ So, here is the current view with those columns hidden:
 <p align="center"><img src="../_attachments/First-03-calibre-hiddencolumns.png" /></p>
 
 This is our starting point.
+
+
+<hr class="colored-rule">
+
+[Previous](intro.md) | [Table of Contents](ToC.md) | [Next](Second-basics.md)
