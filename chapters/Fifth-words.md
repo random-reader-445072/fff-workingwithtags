@@ -49,3 +49,8 @@ Now, to send the alternate chapter display to the column, we will add a line to 
 
 Finally, update the story using the “update from saved metadata” option and now the chapters will be displayed as x/y.
 <p align="center"><img src="../_attachments/Fifth-05-chapterslashtotal-view.png" /></p>
+
+
+<hr class="colored-rule">
+
+[Previous](Fourth-see.md) | [Table of Contents](ToC.md) | [Next](Sixth-fandom-columns.md)
