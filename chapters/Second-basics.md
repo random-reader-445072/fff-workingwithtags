@@ -75,3 +75,8 @@ When the “Look & feel” window opens, on the left side, choose the “Book de
 <p align="center"><img src="../_attachments/Second-06-bookdetails.png" /></p>
 
 In the middle column, in the “Select displayed metadata” area, you can check or uncheck the boxes for the items you wish to see or hide in the book details view.
+
+
+<hr class="colored-rule">
+
+[Previous](First-starting-point.md) | [Table of Contents](ToC.md) | [Next](Third-AO3metadata.md)
