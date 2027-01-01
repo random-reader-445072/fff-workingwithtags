@@ -69,7 +69,7 @@ keep_in_order_fff_mainship:true<br>
 \## Definine ship dividers<br>
 include_metadata_pre:<br>
  fff_romantic=~/<br>
- fff_platonic=~&amp;<br>
+ fff_platonic=~\&amp;<br>
  fff_mainship=~/<br>
  <br>
 \## add to replace metadata<br>
