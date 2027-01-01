@@ -1,20 +1,31 @@
 ### The personal.ini as of the end of this guide
 
 [defaults]
+
 use_camoufox:true
+
 do_camoufox_warmup:true
+
 
 [epub]
 
 [archiveofourown.org]
+
 \## Camoufox settings
+
 username:xxxxxxxx
+
 password:yyyyyyyy
+
 always_login:true
+
 is_adult:true
+
 slow_down_sleep_time:4
 
+
 \## extra_valid_entries
+
 \## I prefer to remove some from the default
 \## I don't really care about the kudos, hits, bookmarks, etc.
 \## removed kudos, hits, bookmarks, collections, collectionsURL,
