@@ -247,3 +247,7 @@ I am not going to “discuss” these, but just listing some of these other exam
  fff_shortfan=>\^The Lord of the Rings\.\*\$=>LotR<br>
  fff_shortfan=>\^The Hobbit\.\*\$=>The Hobbit<br>
 
+
+<hr class="colored-rule">
+
+[Previous](Eighth-ships.md) | [Table of Contents](ToC.md) | [Next](Appendix2.md)
