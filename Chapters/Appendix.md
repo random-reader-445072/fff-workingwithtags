@@ -41,96 +41,96 @@ custom_columns_settings:<br>
  fff_platonic=>#col_platonic<br>
  "No main pair"=>#col_mainship<br>
  fff_mainship=>#col_mainship<br>
-
-\## keep values in order for the titlepage
-keep_in_order_characters:true
-keep_in_order_genre:true
-keep_in_order_category:true
-keep_in_order_fandoms:true
-keep_in_order_ships:true
-
-\## add data sets
-add_to_extra_valid_entries:,fff_shortfan,fff_romantic,fff_platonic,fff_mainship
-
-\## SETUP fff_shortfan
-include_in_fff_shortfan:fandoms
-keep_in_order_fff_shortfan:true
-
-\## SETUP fff_romantic and fff_platonic
-include_in_fff_romantic:ships
-include_in_fff_platonic:ships
-keep_in_order_fff_romantic:true
-keep_in_order_fff_platonic:true
-
-\## SETUP fff_mainship
-include_in_fff_mainship:ships
-keep_in_order_fff_mainship:true
-
-\## Definine ship dividers
-include_metadata_pre:
- fff_romantic=~/
- fff_platonic=~&amp;
- fff_mainship=~/
- 
-\## add to replace metadata
-add_to_replace_metadata:
- fff_mainship_LIST=>\^\(\.+?)\(?:\, \.\*\)\$=>\\1
-
-\## replace_metadata
-replace_metadata:
-\## PUBLISHER
- publisher=>\^archiveofourown.org\$=>AO3 by FFF
-\## PERCY JACKSON
- fff_shortfan=>\^Percy Jackson\.\*\$=>Percy Jackson
-\## HARRY POTTER
- fff_shortfan=>\^Harry Potter\.\*\$=>Harry Potter
- fff_shortfan=>\^Fantastic Beasts\.\*\$=>Harry Potter
-\## MARVEL
- fff_shortfan=>\^Marvel\.\*\$=>MCU
- fff_shortfan=>\^\.\*\(Marvel\.\*\$=>MCU
- fff_romantic,fff_mainship=>\^Loki\/Tony Stark$=>Tony Stark/Loki
-\# fff_shortfan=>\^\.\*Marvel[\s\b]\.\*\$=>MCU
- fff_romantic,fff_mainship=>\^Loki\/Tony Stark$=>Tony Stark/Loki
- fff_shortfan=>\^[Cc]aptain [Aa]merica\.\*\$=>MCU
- fff_shortfan=>\^The Avengers\.\*\$=>MCU
- fff_shortfan=>\^Avengers\.\*\$=>MCU
- fff_shortfan=>\^Thor\.\*\$=>MCU
- fff_shortfan=>\^Iron Man\.\*\$=>MCU
- fff_shortfan=>\^Black Panther\.\*\$=>MCU
- fff_shortfan=>\^Shang-Chi\.\*\$=>MCU
- fff_shortfan=>\^Black Widow\.\*\$=>MCU
- fff_shortfan=>\^Doctor Strange\.\*\$=>MCU
- fff_shortfan=>\^Deadpool\.\*\$=>MCU
- fff_shortfan=>\^Hulk\.\*\$=>MCU
- fff_shortfan=>\^Ant-Man\.\*\$=>MCU
- fff_shortfan=>\^Spider\.\*\$=>MCU
- fff_shortfan=>\^Invaders \(Marvel\)$=>MCU
- fff_shortfan=>\^Loki\.\*\$=>MCU
- fff_shortfan=>\^Thunderbolts\.\*\$=>MCU
- fff_shortfan=>\^WandaVision\.\*\$=>MCU
- fff_shortfan=>\^Hawk[Ee]ye\.\*\$=>MCU
- fff_shortfan=>\^The Falcon and the Winter Soldier\.\*\$=>MCU
- fff_shortfan=>\^Captain Marvel\.\*\$=>MCU
- fff_shortfan=>\^Guardians of the Galaxy\.\*\$=>MCU
- fff_shortfan=>\^Agent Carter\.\*\$=>MCU
- fff_shortfan=>\^Agents of S\.\*\$=>MCU
- fff_shortfan=>\^The Incredible Hulk\.\*\$=>MCU
- fff_shortfan=>\^The Incredible Marvel\.\*\$=>MCU
- fff_shortfan=>\^The Defenders\.\*\$=>MCU
- fff_shortfan=>\^Daredevil\.\*\$=>MCU
- fff_shortfan=>\^Marvel Avengers Movies Universe$=>MCU
- fff_shortfan=>\^marvel movies\.\*\$=>MCU
- fff_shortfan=>\^the avengers 2012$=>MCU
- fff_shortfan=>\^Tasertricks\.\*\$=>MCU
- fff_shortfan=>\^Wintershock\.\*\$=>MCU
- fff_shortfan=>\^Winter Soldier\.\*\$=>MCU
- fff_shortfan=>\^MCU$=>MCU
- fff_shortfan=>\^Romanogers\.\*\$=>MCU
- fff_shortfan=>\^the winter soldier\.\*\$=>MCU
- fff_shortfan=>\^What If\.\*\$=>MCU
- fff_shortfan=>\^wintershieldshock\.\*\$=>MCU
- fff_romantic,fff_mainship=>Phil Coulson\/Darcy Lewis=>Darcy Lewis/Phil Coulson
-\## STAR WARS
+<br>
+\## keep values in order for the titlepage<br>
+keep_in_order_characters:true<br>
+keep_in_order_genre:true<br>
+keep_in_order_category:true<br>
+keep_in_order_fandoms:true<br>
+keep_in_order_ships:true<br>
+<br>
+\## add data sets<br>
+add_to_extra_valid_entries:,fff_shortfan,fff_romantic,fff_platonic,fff_mainship<br>
+<br>
+\## SETUP fff_shortfan<br>
+include_in_fff_shortfan:fandoms<br>
+keep_in_order_fff_shortfan:true<br>
+<br>
+\## SETUP fff_romantic and fff_platonic<br>
+include_in_fff_romantic:ships<br>
+include_in_fff_platonic:ships<br>
+keep_in_order_fff_romantic:true<br>
+keep_in_order_fff_platonic:true<br>
+<br>
+\## SETUP fff_mainship<br>
+include_in_fff_mainship:ships<br>
+keep_in_order_fff_mainship:true<br>
+<br>
+\## Definine ship dividers<br>
+include_metadata_pre:<br>
+ fff_romantic=~/<br>
+ fff_platonic=~&amp;<br>
+ fff_mainship=~/<br>
+ <br>
+\## add to replace metadata<br>
+add_to_replace_metadata:<br>
+ fff_mainship_LIST=>\^\(\.+?)\(?:\, \.\*\)\$=>\\1<br>
+<br>
+\## replace_metadata<br>
+replace_metadata:<br>
+\## PUBLISHER<br>
+ publisher=>\^archiveofourown.org\$=>AO3 by FFF<br>
+\## PERCY JACKSON<br>
+ fff_shortfan=>\^Percy Jackson\.\*\$=>Percy Jackson<br>
+\## HARRY POTTER<br>
+ fff_shortfan=>\^Harry Potter\.\*\$=>Harry Potter<br>
+ fff_shortfan=>\^Fantastic Beasts\.\*\$=>Harry Potter<br>
+\## MARVEL<br>
+ fff_shortfan=>\^Marvel\.\*\$=>MCU<br>
+ fff_shortfan=>\^\.\*\(Marvel\.\*\$=>MCU<br>
+ fff_romantic,fff_mainship=>\^Loki\/Tony Stark$=>Tony Stark/Loki<br>
+\# fff_shortfan=>\^\.\*Marvel[\s\b]\.\*\$=>MCU<br>
+ fff_romantic,fff_mainship=>\^Loki\/Tony Stark$=>Tony Stark/Loki<br>
+ fff_shortfan=>\^[Cc]aptain [Aa]merica\.\*\$=>MCU<br>
+ fff_shortfan=>\^The Avengers\.\*\$=>MCU<br>
+ fff_shortfan=>\^Avengers\.\*\$=>MCU<br>
+ fff_shortfan=>\^Thor\.\*\$=>MCU<br>
+ fff_shortfan=>\^Iron Man\.\*\$=>MCU<br>
+ fff_shortfan=>\^Black Panther\.\*\$=>MCU<br>
+ fff_shortfan=>\^Shang-Chi\.\*\$=>MCU<br>
+ fff_shortfan=>\^Black Widow\.\*\$=>MCU<br>
+ fff_shortfan=>\^Doctor Strange\.\*\$=>MCU<br>
+ fff_shortfan=>\^Deadpool\.\*\$=>MCU<br>
+ fff_shortfan=>\^Hulk\.\*\$=>MCU<br>
+ fff_shortfan=>\^Ant-Man\.\*\$=>MCU<br>
+ fff_shortfan=>\^Spider\.\*\$=>MCU<br>
+ fff_shortfan=>\^Invaders \(Marvel\)$=>MCU<br>
+ fff_shortfan=>\^Loki\.\*\$=>MCU<br>
+ fff_shortfan=>\^Thunderbolts\.\*\$=>MCU<br>
+ fff_shortfan=>\^WandaVision\.\*\$=>MCU<br>
+ fff_shortfan=>\^Hawk[Ee]ye\.\*\$=>MCU<br>
+ fff_shortfan=>\^The Falcon and the Winter Soldier\.\*\$=>MCU<br>
+ fff_shortfan=>\^Captain Marvel\.\*\$=>MCU<br>
+ fff_shortfan=>\^Guardians of the Galaxy\.\*\$=>MCU<br>
+ fff_shortfan=>\^Agent Carter\.\*\$=>MCU<br>
+ fff_shortfan=>\^Agents of S\.\*\$=>MCU<br>
+ fff_shortfan=>\^The Incredible Hulk\.\*\$=>MCU<br>
+ fff_shortfan=>\^The Incredible Marvel\.\*\$=>MCU<br>
+ fff_shortfan=>\^The Defenders\.\*\$=>MCU<br>
+ fff_shortfan=>\^Daredevil\.\*\$=>MCU<br>
+ fff_shortfan=>\^Marvel Avengers Movies Universe$=>MCU<br>
+ fff_shortfan=>\^marvel movies\.\*\$=>MCU<br>
+ fff_shortfan=>\^the avengers 2012$=>MCU<br>
+ fff_shortfan=>\^Tasertricks\.\*\$=>MCU<br>
+ fff_shortfan=>\^Wintershock\.\*\$=>MCU<br>
+ fff_shortfan=>\^Winter Soldier\.\*\$=>MCU<br>
+ fff_shortfan=>\^MCU$=>MCU<br>
+ fff_shortfan=>\^Romanogers\.\*\$=>MCU<br>
+ fff_shortfan=>\^the winter soldier\.\*\$=>MCU<br>
+ fff_shortfan=>\^What If\.\*\$=>MCU<br>
+ fff_shortfan=>\^wintershieldshock\.\*\$=>MCU<br>
+ fff_romantic,fff_mainship=>Phil Coulson\/Darcy Lewis=>Darcy Lewis/Phil Coulson<br>
+\## STAR WARS<br>
  fff_shortfan=>\^[Ss]tar [Ww]ars\.\*\$=>Star Wars
  fff_shortfan=>\^The Force Awakens\.\*\$=>Star Wars
  fff_shortfan=>\^The Last Jedi$=>Star Wars
