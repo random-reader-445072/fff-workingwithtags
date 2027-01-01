@@ -49,3 +49,9 @@ For <u>stories where the \#fffmeta has now been downloaded</u>, as you make chan
 <p align="center"><img src="../_attachments/Third-06-update-column.png" /></p>
 
 The book will update and process the changes based on your configuration changes. Examples of this later.
+
+
+<hr class="colored-rule">
+
+[Previous](Second-basics.md) | [Table of Contents](ToC.md) | [Next](Fourth-see.md)
+
