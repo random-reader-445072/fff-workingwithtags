@@ -1,3 +1,4 @@
+# Third, Capturing the raw AO3 metadata
 
 There are 2 primary reasons for saving all AO3 metadata to Calibre. And both come down to availability. First, if a story disappears in the future, you have already saved all the metadata into Calibre and can manipulate it however you please. Second, if you want to change how tags and data are being processed, you can do so without having to “phone home” to AO3. The metadata is already in Calibre. Obviously, this is helpful if AO3 has any downtime also.
 
