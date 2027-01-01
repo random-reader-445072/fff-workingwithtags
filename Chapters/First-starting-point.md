@@ -13,7 +13,9 @@ When we run a story through FFF download, our Calibre library will then look lik
 
 I’m sorry that you may have to zoom in or enlarge, but you can see that some of the story’s data is pushed to the default Calibre columns. But there is a lot more data available to use which requires us setting up custom columns.
 
+<hr class="colored-rule">
 > Note: Going forward, from this view, I personally have hidden a few of the columns including: Tags, Size, Rating, and Published. I have also re-arranged them a little. I do normally use the Rating column for my personal ratings but have hidden it for now.
+<hr class="colored-rule">
 
 So, here is the current view with those columns hidden:
 
