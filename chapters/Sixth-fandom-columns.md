@@ -39,3 +39,8 @@ To populate the new column, go to the Configure FFF Custom Columns tab and set t
 <p align="center"><img src="../_attachments/Sixth-05-mapcolumn.png" /></p>
 
 As mentioned, I do hide this column. The data is present as needed, like the \#fffmeta column, but I prefer to display only one of the next columns we will be creating.
+
+
+<hr class="colored-rule">
+
+[Previous](Fifth-words.md) | [Table of Contents](ToC.md) | [Next](Seventh-modify-fandoms.md)
