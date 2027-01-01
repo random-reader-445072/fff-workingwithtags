@@ -131,127 +131,128 @@ replace_metadata:<br>
  fff_shortfan=>\^wintershieldshock\.\*\$=>MCU<br>
  fff_romantic,fff_mainship=>Phil Coulson\/Darcy Lewis=>Darcy Lewis/Phil Coulson<br>
 \## STAR WARS<br>
- fff_shortfan=>\^[Ss]tar [Ww]ars\.\*\$=>Star Wars
- fff_shortfan=>\^The Force Awakens\.\*\$=>Star Wars
- fff_shortfan=>\^The Last Jedi$=>Star Wars
- fff_shortfan=>\^Reylo\.\*=>Star Wars
- fff_shortfan=>\^\#Reylo\.\*=>Star Wars
- fff_romantic,fff_mainship=>Rey\/Ben\.\*=>Rey/Kylo Ren|Ben Solo
- fff_romantic,fff_mainship=>Kylo Ren\/Rey=>Rey/Kylo Ren|Ben Solo
-\## THE HUNGER GAMES
- fff_shortfan=>\^\.\*Hunger Games\.\*\$=>The Hunger Games
- fff_shortfan=>\^The Ballad of Songbirds\.\*\$=>The Hunger Games
- fff_shortfan=>\^\.\*Sunrise [Oo]n [Tt]he Reaping\.\*\$=>The Hunger Games
-\## STAR TREK
- fff_shortfan=>\^Star Trek 2009$=>Star Trek (Kelvin)
- fff_shortfan=>\^Star Trek: Alternate Original\.\*\$=>Star Trek (Kelvin)
- fff_shortfan=>\^Star Trek AOS$=>Star Trek (Kelvin)
- fff_shortfan=>\^Star Trek Reboot$=>Star Trek (Kelvin)
-\## JANE AUSTEN
- fff_shortfan=>\^Sanditon\.\*\$=>Austen: Sanditon
- fff_shortfan=>\^AUSTEN Jane\.\*\$=>Austen:
- fff_shortfan=>\^Emma - Jane Austen$=>Austen: Emma
- fff_shortfan=>\^Emma \(2020\)$=>Austen: Emma
- fff_shortfan=>\^Emma \(TV 2009\)$=>Austen: Emma
- fff_shortfan=>\^Sense and Sensibility\.\*\$=>Austen: Sense and Sensibility
-\## DCU
- fff_shortfan=>\^Batman\.\*\$=>DCU
- fff_shortfan=>\^DCU Anim\.\*\$=>DCU
- fff_shortfan=>\^Justice League\.\*\$=>DCU
- fff_shortfan=>\^DC Extended\.\*\$=>DCU
- fff_shortfan=>\^Arrow \(TV\.\*\$=>DCU
- fff_shortfan=>\^Batwoman\.\*\$=>DCU
- fff_shortfan=>\^Harley Quinn\.\*\$=>DCU
- fff_shortfan=>\^Supergirl\.\*\$=>DCU
- fff_shortfan=>\^The Flash \(TV\.\*\$=>DCU
- fff_shortfan=>\^Wonder Woman\.\*\$=>DCU
- fff_shortfan=>\^DC's Legends\.\*\$=>DCU
- fff_shortfan=>\^Titans \(TV\.\*\$=>DCU
- fff_shortfan=>\^Superman\.\*\$=>DCU
- fff_shortfan=>\^DC Animated\.\*\$=>DCU
- fff_shortfan=>\^World's Finest\.\*\$=>DCU
- fff_shortfan=>\^DCU \(Comics\)$=>DCU
-\## OTHER FANDOMS
- fff_shortfan=>\^Bridgerton\(\.\*)=>Bridgerton Series
- fff_shortfan=>\^Biohazard\(\.\*)=>Resident Evil
- fff_shortfan=>\^Resident Evil\(\.\*)=>Resident Evil
- fff_shortfan=>\^Alpha and Omega - Patricia Briggs=>Alpha and Omega (Patricia Briggs)
- fff_shortfan=>\^Mercy Thompson Series\.\*=>Mercy Thompson (Patricia Briggs)
- fff_shortfan=>\^Stephanie Plum\.\*=>Stephanie Plum (Janet Evanovich)
- fff_shortfan=>\^Buffy the Vampire\.\*\$=>Buffy the Vampire Slayer
- fff_shortfan=>\^North and South - Elizabeth Gaskell\.\*\$=>Gaskell: North & South
- fff_shortfan=>\^Pirates of the Carib\.\*\$=>Pirates of the Caribbean
- fff_shortfan=>\^The Last of Us\.\*\$=>The Last of Us
- fff_romantic,fff_mainship=>Richard Carlisle\/Mary Crawley=>Mary Crawley/Richard Carlisle
- fff_romantic,fff_mainship=>Simon Basset\/Daphne Bridgerton=>Daphne Bridgerton/Simon Basset
- fff_romantic,fff_mainship=>\^Kate Beckett\/Richard Castle$=>Caskett
- fff_shortfan=>\^Doctor Who\.\*\$=>Doctor Who
- fff_shortfan=>\^Game of Thrones\.\*\$=>GoT
- fff_shortfan=>\^\.\*Song of Ice and Fire\.\*\$=>GoT
- fff_shortfan=>\^House of the Dragon\.\*\$=>GoT
- fff_shortfan=>\^Chronicles of Narnia\.\*\$=>Chronicles of Narnia
- fff_shortfan=>\^The Vampire Diaries\.\*\$=>The Vampire Diaries
- fff_shortfan=>\^The Originals \(TV\)$=>The Vampire Diaries
- fff_shortfan=>\^Legacies \(TV 2018\)=>The Vampire Diaries
-\## LORD OF THE RINGS
- fff_shortfan=>\^The Lord of the Rings\.\*\$=>LotR
- fff_shortfan=>\^The Hobbit\.\*\$=>The Hobbit
-\## TEST FOR OTHERS
- fff_shortfan=>\^Avatar\: The Last Airbender$=>ATLA
- fff_shortfan=>\^\.\*Hero Academia\.\*\$=>My Hero Academia
-\# fff_shortfan=>陈情令 \| The Untamed\(\.\*)=>MZDS3
-\# fff_shortfan=>魔道祖师 - 墨香铜臭 \| Módào Zǔshī - Mòxiāng Tóngxiù=>MZDS4
- fff_shortfan=>\^Twilight Series\.\*\$=>Twilight Series
- fff_shortfan=>\^Twilight \(Movies\.\*\$=>Twilight Series
- fff_shortfan=>\^더 게이머 \| The Gamer\.\*\$=>The Gamer
- fff_shortfan=>\^\.\*Solo Leveling\.\*\$=>Solo Leveling
-\## ----------- GENERAL STUFF
- characters=>\^OC(s|)$=>Original Character(s)
- characters=>\^OFC(s|)$=>Original Female Character(s)
- characters=>\^OMC(s|)$=>Original Male Character(s)
- characters=>\^Original \(\.\*)Character(\(s\)|s|)\.\*\$=>Original Character(s)
-\# category=> (- All Media Types|- Fandom|\(Movies\)|\(Movie [0-9]+\)|\(Comics\)|\(TV\))$=>
- characters=>\(mentions of\) =>
- characters=> \([Ch]haracter\)=>
- characters=> ?\((cameo|briefly|if you squint|sort of)\)=>
- characters=> - Character=>
- characters=>\^Other mentions$=>
-\## replace orphan_account author links with one that works.
- authorUrl=>(/users/orphan_account)/pseuds/\.\*\$=>\1
+ fff_shortfan=>\^[Ss]tar [Ww]ars\.\*\$=>Star Wars<br>
+ fff_shortfan=>\^The Force Awakens\.\*\$=>Star Wars<br>
+ fff_shortfan=>\^The Last Jedi$=>Star Wars<br>
+ fff_shortfan=>\^Reylo\.\*=>Star Wars<br>
+ fff_shortfan=>\^\#Reylo\.\*=>Star Wars<br>
+ fff_romantic,fff_mainship=>Rey\/Ben\.\*=>Rey/Kylo Ren|Ben Solo<br>
+ fff_romantic,fff_mainship=>Kylo Ren\/Rey=>Rey/Kylo Ren|Ben Solo<br>
+\## THE HUNGER GAMES<br>
+ fff_shortfan=>\^\.\*Hunger Games\.\*\$=>The Hunger Games<br>
+ fff_shortfan=>\^The Ballad of Songbirds\.\*\$=>The Hunger Games<br>
+ fff_shortfan=>\^\.\*Sunrise [Oo]n [Tt]he Reaping\.\*\$=>The Hunger Games<br>
+\## STAR TREK<br>
+ fff_shortfan=>\^Star Trek 2009$=>Star Trek (Kelvin)<br>
+ fff_shortfan=>\^Star Trek: Alternate Original\.\*\$=>Star Trek (Kelvin)<br>
+ fff_shortfan=>\^Star Trek AOS$=>Star Trek (Kelvin)<br>
+ fff_shortfan=>\^Star Trek Reboot$=>Star Trek (Kelvin)<br>
+\## JANE AUSTEN<br>
+ fff_shortfan=>\^Sanditon\.\*\$=>Austen: Sanditon<br>
+ fff_shortfan=>\^AUSTEN Jane\.\*\$=>Austen:<br>
+ fff_shortfan=>\^Emma - Jane Austen$=>Austen: Emma<br>
+ fff_shortfan=>\^Emma \(2020\)$=>Austen: Emma<br>
+ fff_shortfan=>\^Emma \(TV 2009\)$=>Austen: Emma<br>
+ fff_shortfan=>\^Sense and Sensibility\.\*\$=>Austen: Sense and Sensibility<br>
+\## DCU<br>
+ fff_shortfan=>\^Batman\.\*\$=>DCU<br>
+ fff_shortfan=>\^DCU Anim\.\*\$=>DCU<br>
+ fff_shortfan=>\^Justice League\.\*\$=>DCU<br>
+ fff_shortfan=>\^DC Extended\.\*\$=>DCU<br>
+ fff_shortfan=>\^Arrow \(TV\.\*\$=>DCU<br>
+ fff_shortfan=>\^Batwoman\.\*\$=>DCU<br>
+ fff_shortfan=>\^Harley Quinn\.\*\$=>DCU<br>
+ fff_shortfan=>\^Supergirl\.\*\$=>DCU<br>
+ fff_shortfan=>\^The Flash \(TV\.\*\$=>DCU<br>
+ fff_shortfan=>\^Wonder Woman\.\*\$=>DCU<br>
+ fff_shortfan=>\^DC's Legends\.\*\$=>DCU<br>
+ fff_shortfan=>\^Titans \(TV\.\*\$=>DCU<br>
+ fff_shortfan=>\^Superman\.\*\$=>DCU<br>
+ fff_shortfan=>\^DC Animated\.\*\$=>DCU<br>
+ fff_shortfan=>\^World's Finest\.\*\$=>DCU<br>
+ fff_shortfan=>\^DCU \(Comics\)$=>DCU<br>
+\## OTHER FANDOMS<br>
+ fff_shortfan=>\^Bridgerton\(\.\*)=>Bridgerton Series<br>
+ fff_shortfan=>\^Biohazard\(\.\*)=>Resident Evil<br>
+ fff_shortfan=>\^Resident Evil\(\.\*)=>Resident Evil<br>
+ fff_shortfan=>\^Alpha and Omega - Patricia Briggs=>Alpha and Omega (Patricia Briggs)<br>
+ fff_shortfan=>\^Mercy Thompson Series\.\*=>Mercy Thompson (Patricia Briggs)<br>
+ fff_shortfan=>\^Stephanie Plum\.\*=>Stephanie Plum (Janet Evanovich)<br>
+ fff_shortfan=>\^Buffy the Vampire\.\*\$=>Buffy the Vampire Slayer<br>
+ fff_shortfan=>\^North and South - Elizabeth Gaskell\.\*\$=>Gaskell: North & South<br>
+ fff_shortfan=>\^Pirates of the Carib\.\*\$=>Pirates of the Caribbean<br>
+ fff_shortfan=>\^The Last of Us\.\*\$=>The Last of Us<br>
+ fff_romantic,fff_mainship=>Richard Carlisle\/Mary Crawley=>Mary Crawley/Richard Carlisle<br>
+ fff_romantic,fff_mainship=>Simon Basset\/Daphne Bridgerton=>Daphne Bridgerton/Simon Basset<br>
+ fff_romantic,fff_mainship=>\^Kate Beckett\/Richard Castle$=>Caskett<br>
+ fff_shortfan=>\^Doctor Who\.\*\$=>Doctor Who<br>
+ fff_shortfan=>\^Game of Thrones\.\*\$=>GoT<br>
+ fff_shortfan=>\^\.\*Song of Ice and Fire\.\*\$=>GoT<br>
+ fff_shortfan=>\^House of the Dragon\.\*\$=>GoT<br>
+ fff_shortfan=>\^Chronicles of Narnia\.\*\$=>Chronicles of Narnia<br>
+ fff_shortfan=>\^The Vampire Diaries\.\*\$=>The Vampire Diaries<br>
+ fff_shortfan=>\^The Originals \(TV\)$=>The Vampire Diaries<br>
+ fff_shortfan=>\^Legacies \(TV 2018\)=>The Vampire Diaries<br>
+\## LORD OF THE RINGS<br>
+ fff_shortfan=>\^The Lord of the Rings\.\*\$=>LotR<br>
+ fff_shortfan=>\^The Hobbit\.\*\$=>The Hobbit<br>
+\## TEST FOR OTHERS<br>
+ fff_shortfan=>\^Avatar\: The Last Airbender$=>ATLA<br>
+ fff_shortfan=>\^\.\*Hero Academia\.\*\$=>My Hero Academia<br>
+\# fff_shortfan=>陈情令 \| The Untamed\(\.\*)=>MZDS3<br>
+\# fff_shortfan=>魔道祖师 - 墨香铜臭 \| Módào Zǔshī - Mòxiāng Tóngxiù=>MZDS4<br>
+ fff_shortfan=>\^Twilight Series\.\*\$=>Twilight Series<br>
+ fff_shortfan=>\^Twilight \(Movies\.\*\$=>Twilight Series<br>
+ fff_shortfan=>\^더 게이머 \| The Gamer\.\*\$=>The Gamer<br>
+ fff_shortfan=>\^\.\*Solo Leveling\.\*\$=>Solo Leveling<br>
+\## ----------- GENERAL STUFF<br>
+ characters=>\^OC(s|)$=>Original Character(s)<br>
+ characters=>\^OFC(s|)$=>Original Female Character(s)<br>
+ characters=>\^OMC(s|)$=>Original Male Character(s)<br>
+ characters=>\^Original \(\.\*)Character(\(s\)|s|)\.\*\$=>Original Character(s)<br>
+\# category=> (- All Media Types|- Fandom|\(Movies\)|\(Movie [0-9]+\)|\(Comics\)|\(TV\))$=><br>
+ characters=>\(mentions of\) =><br>
+ characters=> \([Ch]haracter\)=><br>
+ characters=> ?\((cameo|briefly|if you squint|sort of)\)=><br>
+ characters=> - Character=><br>
+ characters=>\^Other mentions$=><br>
+\## replace orphan_account author links with one that works.<br>
+ authorUrl=>(/users/orphan_account)/pseuds/\.\*\$=>\1<br>
+<br>
+<br>
+## More replace_metadata: samples<br>
+<br>
+I am not going to “discuss” these, but just listing some of these other examples. Some of these are already in my personal.ini as above but were not discussed in the sections on changing fandom names, etc. Some of these I have not tested extensively; they were quickly done for other users to try. Remember…you can change them to your own preferences.<br>
+<br>
+ publisher=>\^archiveofourown.org$=>AO3 by FFF<br>
+ fff_shortfan=>\^Avatar\: The Last Airbender$=>ATLA<br>
+ fff_shortfan=>\^\.\*Hero Academia\.\*\$=>My Hero Academia<br>
+ fff_shortfan=>陈情令 \| The Untamed(\.\*)=>MZDS3<br>
+ fff_shortfan=>魔道祖师 - 墨香铜臭 \| Módào Zǔshī - Mòxiāng Tóngxiù=>MZDS4<br>
+ fff_shortfan=>\^Twilight Series\.\*$=>Twilight Series<br>
+ fff_shortfan=>\^Twilight \(Movies\.\*$=>Twilight Series<br>
+ fff_shortfan=>\^더 게이머 \| The Gamer\.\*\$=>The Gamer<br>
+ fff_shortfan=>\^\.\*Solo Leveling\.\*\$=>Solo Leveling<br>
+ fff_shortfan=>\^Doctor Who\.\*\$=>Doctor Who<br>
+ fff_shortfan=>\^Game of Thrones\.\*\$=>GoT<br>
+ fff_shortfan=>\^\.\*Song of Ice and Fire\.\*\$=>GoT<br>
+ fff_shortfan=>\^House of the Dragon\.\*\$=>GoT<br>
+ fff_shortfan=>\^Chronicles of Narnia\.\*\$=>Chronicles of Narnia<br>
+ fff_shortfan=>\^The Vampire Diaries\.\*\$=>The Vampire Diaries<br>
+ fff_shortfan=>\^The Originals \(TV\)\$=>The Vampire Diaries<br>
+ fff_shortfan=>\^Legacies \(TV 2018\)=>The Vampire Diaries<br>
+\## LORD OF THE RINGS<br>
+ fff_shortfan=>\^The Lord of the Rings\.\*\$=>LotR<br>
+ fff_shortfan=>\^The Hobbit\.\*\$=>The Hobbit<br>
 
-
-## More replace_metadata: samples
-
-I am not going to “discuss” these, but just listing some of these other examples. Some of these are already in my personal.ini as above but were not discussed in the sections on changing fandom names, etc. Some of these I have not tested extensively; they were quickly done for other users to try. Remember…you can change them to your own preferences.
-
- publisher=>\^archiveofourown.org$=>AO3 by FFF
- fff_shortfan=>\^Avatar\: The Last Airbender$=>ATLA
- fff_shortfan=>\^\.\*Hero Academia\.\*\$=>My Hero Academia
- fff_shortfan=>陈情令 \| The Untamed(\.\*)=>MZDS3
- fff_shortfan=>魔道祖师 - 墨香铜臭 \| Módào Zǔshī - Mòxiāng Tóngxiù=>MZDS4
- fff_shortfan=>\^Twilight Series\.\*$=>Twilight Series
- fff_shortfan=>\^Twilight \(Movies\.\*$=>Twilight Series
- fff_shortfan=>\^더 게이머 \| The Gamer\.\*\$=>The Gamer
- fff_shortfan=>\^\.\*Solo Leveling\.\*\$=>Solo Leveling
- fff_shortfan=>\^Doctor Who\.\*\$=>Doctor Who
- fff_shortfan=>\^Game of Thrones\.\*\$=>GoT
- fff_shortfan=>\^\.\*Song of Ice and Fire\.\*\$=>GoT
- fff_shortfan=>\^House of the Dragon\.\*\$=>GoT
- fff_shortfan=>\^Chronicles of Narnia\.\*\$=>Chronicles of Narnia
- fff_shortfan=>\^The Vampire Diaries\.\*\$=>The Vampire Diaries
- fff_shortfan=>\^The Originals \(TV\)\$=>The Vampire Diaries
- fff_shortfan=>\^Legacies \(TV 2018\)=>The Vampire Diaries
-\## LORD OF THE RINGS
- fff_shortfan=>\^The Lord of the Rings\.\*\$=>LotR
- fff_shortfan=>\^The Hobbit\.\*\$=>The Hobbit
-
-
+<br><br><br>
 
 ## Link to guide on Generate Cover plugin usage for custom covers
 
 I am not going to even start covering this myself, even though I do use it. But this document is long enough (over 40 pages in Word!).
 
 You can start with wordsandpics’ guide here: [https://wordsandpics.github.io/fff-covers/](https://wordsandpics.github.io/fff-covers/)
+<br><br><br>
 
 ## Other links and guides
 
