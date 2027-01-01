@@ -13,7 +13,7 @@ After the restart, on the FFF Custom Columns tab, set the AO3 Relationships colu
 
 On a new download or if you update from saved metadata, the Relationships data will now be pushed to this column.
 
-![[Eighth-01-ao3ships.png]]
+<p align="center"><img src="../_attachments/Eighth-01-ao3ships.png" /></p>
 
 ## Ships: Separating romantic and platonic
 
@@ -23,8 +23,8 @@ In this section we will be separating romantic pairings from platonic (friends) 
 
 Create 2 more columns, one for romantic ships and one for platonic.
 
-![[Eighth-02-rompaircol.png]]
-![[Eighth-03-platpaircol.png]]
+<p align="center"><img src="../_attachments/Eighth-02-rompaircol.png" /></p>
+<p align="center"><img src="../_attachments/Eighth-03-platpaircol.png" /></p>
 
 Finish with the normal restart of Calibre.
 
@@ -36,17 +36,17 @@ Click the FFF button and choose edit personal.ini.
 
 First, add new entries to the previously used “add_to_extra_valid_entries:” line. I am calling them fff_romantic and fff_platonic.
 
-![[Eighth-04-addvalid.png]]
+<p align="center"><img src="../_attachments/Eighth-04-addvalid.png" /></p>
 
 Second, add the lines to define and set the data for ao3_romantic and ao3_platonic.
 
-![[Eighth-05-includeorder.png]]
+<p align="center"><img src="../_attachments/Eighth-05-includeorder.png" /></p>
 
 Third, we have to define that romantic pairs will have a “/” while platonic will have a “&”. This is how we know which are which. So we will be adding a new line to the personal.ini, still in the [archiveofourown.org] section.
 
 The setting we are adding is: include_metadata_pre: and we will have 2 lines under it.
 
-![[Eighth-06-splitondivider.png]]
+<p align="center"><img src="../_attachments/Eighth-06-splitondivider.png" /></p>
 
 > <font color="#0070c0">Info: So what is going on here?</font>
 > 
@@ -60,7 +60,7 @@ The setting we are adding is: include_metadata_pre: and we will have 2 lines und
 <br><br>
 Fourth, we add the lines to send the fff_romantic and fff_platonic data to our custom_columns_settings.
 
-![[Eighth-07-custcolset.png]]
+<p align="center"><img src="../_attachments/Eighth-07-custcolset.png" /></p>
 
 Do you see something weird there? Yes. There are two lines for \#col_romantic. In the first line we are sending the literal string “No romantic pairings” to the column. In the second line we are sending the fff_romantic data to the column. Why do this?
 
@@ -74,7 +74,7 @@ You can do something similar for the platonic data as well. It is rarer that the
 
 With all the entries made, a new download or updating an existing story from saved data might look like:
 
-![[Eighth-08-results.png]]
+<p align="center"><img src="../_attachments/Eighth-08-results.png" /></p>
 
 Again, I personally usually hide these columns from my main view. Instead, I display only the next column we will discuss…the main ship.
 
@@ -84,19 +84,19 @@ And we are nearing the end. This is the last major column I will illustrate. In 
 
 One more time, one more custom column.
 
-![[Eighth-09-mainshipcol.png]]
+<p align="center"><img src="../_attachments/Eighth-09-mainshipcol.png" /></p>
 
 Next we define the data in the personal.ini, like above.
 
-![[Eighth-10-mainshipvalid.png]]
-![[Eighth-11-mainshipinclude.png]]
+<p align="center"><img src="../_attachments/Eighth-10-mainshipvalid.png" /></p>
+<p align="center"><img src="../_attachments/Eighth-11-mainshipinclude.png" /></p>
 
 We also have to add a line to the include_metadata_pre: setting for fff_mainship:
-![[Eighth-12-divider.png]]
+<p align="center"><img src="../_attachments/Eighth-12-divider.png" /></p>
 
 A new line is also necessary for this data. To this point, the data in fff_mainship is identical to the data in fff_romantic. But we want only the FIRST value to be displayed.  So we will add the following setting and line:
 
-![[Eighth-13-mainshiplist.png]]
+<p align="center"><img src="../_attachments/Eighth-13-mainshiplist.png" /></p>
 
 <hr>
 <font color="#0070c0">Info: How this works.</font>
@@ -112,13 +112,13 @@ A new line is also necessary for this data. To this point, the data in fff_mains
 
 And finally we add lines to the custom_columns_settings for fff_mainship.
 
-![[Eighth-14-mainshipcuscol.png]]
+<p align="center"><img src="../_attachments/Eighth-14-mainshipcuscol.png" /></p>
 
 The “No main pair” line is optional, just like “No romantic pairings” above. Without that line, if there is no main pair, ie., if it was a gen fic with no romantic pairings, then the line will just be empty.
 
 The final result when you download books or updated from saved metadata should, hopefully, look like this.
 
-![[Eighth-15-mainshipresultts.png]]
+<p align="center"><img src="../_attachments/Eighth-15-mainshipresultts.png" /></p>
 
 You should see only “&” relationships in the Platonic column and only “/” relationships in the Romantic column, and only the main ship in the Main Ship column. (Remember, the Main Ship entry is the first ship tagged/listed on AO3. But that same ship may not be first in the Romantic column since those entries get alphabetized when being written to Calibre.)
 
@@ -139,11 +139,11 @@ For example, perhaps you have the ship “Loki/Tony Stark” but perhaps your pr
 
 fff_romantic,fff_mainship=>\^Loki\/Tony Stark\$=>Tony Stark/Loki
 
-![[Eighth-16-manipulateships.png]]
+<p align="center"><img src="../_attachments/Eighth-16-manipulateships.png" /></p>
 
 We specify both fff_romantic and fff_mainship at the beginning since the romantic pairings could appear in both data sets. Then we look for the string “Loki/Tony Stark” but remember that “/” is a special character so we use the “\” in front of it.
 
-![[Eighth-17-mainshipresults.png]]
+<p align="center"><img src="../_attachments/Eighth-17-mainshipresults.png" /></p>
 
 You see that the original string (from the raw AO3 data in AO3_ships, displayed as AO3 Relationships) is Loki/Tony Stark. But our edit for ao3_romantic and ao3_mainship now displays Tony Stark/Loki.
 
