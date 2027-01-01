@@ -1,3 +1,4 @@
+# Sixth, Putting the AO3 fandoms into a column
 
 Fandom tags seem to be one case where most people do want to modify them. Sometimes just to shorten them (ie., instead of “Harry Potter – J. K. Rowling” display just “Harry Potter”). Sometimes because multiple fandom names can really be lumped together into one name (ie., instead of Iron Man and Captain America and Thor and The Avengers, you can change them to all share one fandom name such as MCU). Because there are SO many fandoms, and because every one of us may want to change them in different ways, this guide can **not** possibly cover everything. But it is a start.
 
