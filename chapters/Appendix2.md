@@ -19,3 +19,8 @@ MobileRead Forum, Generate Cover plugin thread: [https://www.mobileread.com/foru
 MobileRead Forum, Metadata Management for Fanfiction thread: [https://www.mobileread.com/forums/showthread.php?t=352403](https://www.mobileread.com/forums/showthread.php?t=352403)
 
 Stormy Crossroads guide: [https://maelstrom.quest/2026/02/24/calibre-fff-guide/](https://maelstrom.quest/2026/02/24/calibre-fff-guide/)
+
+
+<hr class="colored-rule">
+
+[Previous](Appendix.md) | [Table of Contents](ToC.md) 
