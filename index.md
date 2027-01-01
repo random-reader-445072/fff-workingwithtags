@@ -11,16 +11,20 @@ Recently I’ve chimed in on a few questions at reddit.com/r/Calibre about using
 If you are interested in changing how fandom names are displayed in Calibre (combining fandoms into one name or creating short names or nicknames for fandoms) along with some other column options, then I hope you will find this document helpful.
 
 For example, here is a picture of the fandoms tagged for a particular story.<br>
-<p align="center"><img src="./_attachments/Introduction-01.png" width="800" /></p>
+<p align="center"><img src="./_attachments/Introduction-01.png" width="600" /></p>
 <br>
 My personal preference is that instead of 13 different fandoms that are all part of the Marvel universe, I would rather display in Calibre just 1 instance of “Marvel” or “MCU”. Your personal preference may instead be to split these 13 tags into “Marvel (Movies)” and “Marvel (TV)”. <br><br>
-
-<p align="center"><img src="./_attachments/Introduction-example02.png" width="75%" /></p>
+Example: show "MCU" instead of multiple MCU fandoms<br>
+<p align="center"><img src="./_attachments/Introduction-example02.png" width="600" /></p>
+<br>
+Example: show "DCU" instead of multiple DC fandoms<br>
 <p align="center"><img src="./_attachments/Introduction-example03.png" /></p>
 
 No matter your preference, displaying only 1 or 2 fandom tags, instead of 13, makes for a much cleaner look in Calibre.
 
 If you are interested in this, hopefully this guide is for you.
+
+Along the way we will also discuss custom columns for Words, Chapters, Status, and even platonic and romantic ships.
 <br>
 <br>
 **Prerequisite**: You must have Calibre installed. You must have the FanFicFare (hereafter FFF) plugin installed. You must be able to download stories from AO3. It doesn’t matter if you are using the browser cache method or the camoufox method. But you must already be setup and able to download stories from AO3.
