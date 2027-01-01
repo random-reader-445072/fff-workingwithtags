@@ -1,3 +1,5 @@
+# Fifth, Words, chapters, status, and dates
+
 Let’s start with a few simple ones like: Words, Chapters, Status, and the various dates (published, updated, packaged). These are easier to setup as they don’t require edits to the FFF personal.ini. You do not have to do all of these. It all depends on which columns you wish to have visible.
 
 Create the custom columns that you wish to have visible.
