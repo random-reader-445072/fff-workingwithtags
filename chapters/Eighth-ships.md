@@ -154,3 +154,8 @@ fff_romantic,fff_mainship=>\^Kate Beckett\/Richard Castle\$=>Caskett
 
 <br><br>
 Now...really...<font color="#ff0000">THE END</font>
+
+
+<hr class="colored-rule">
+
+[Previous](Seventh-modify-fandoms.md) | [Table of Contents](ToC.md) | [Next](Appendix.md)
