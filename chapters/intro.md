@@ -37,4 +37,5 @@ Note 1: There are **other ways** to accomplish some, if not all, of these things
 Note 2: I use Windows 11 and my Calibre version at this time is 9.19.
 
 <hr class="colored-rule">
+
 [Table of Contents](ToC.md) | [Next](First-starting-point.md)
