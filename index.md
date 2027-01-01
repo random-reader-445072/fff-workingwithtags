@@ -13,7 +13,11 @@ If you are interested in changing how fandom names are displayed in Calibre (com
 For example, here is a picture of the fandoms tagged for a particular story.<br>
 <p align="center"><img src="./_attachments/Introduction-01.png" width="800" /></p>
 <br>
-My personal preference is that instead of 13 different fandoms that are all part of the Marvel universe, I would rather display in Calibre just 1 instance of “Marvel” or “MCU”. Your personal preference may instead be to split these 13 tags into “Marvel (Movies)” and “Marvel (TV)”. No matter your preference, displaying only 1 or 2 fandom tags, instead of 13, makes for a much cleaner look in Calibre.
+My personal preference is that instead of 13 different fandoms that are all part of the Marvel universe, I would rather display in Calibre just 1 instance of “Marvel” or “MCU”. Your personal preference may instead be to split these 13 tags into “Marvel (Movies)” and “Marvel (TV)”. <br><br>
+
+
+
+No matter your preference, displaying only 1 or 2 fandom tags, instead of 13, makes for a much cleaner look in Calibre.
 
 If you are interested in this, hopefully this guide is for you.
 <br>
