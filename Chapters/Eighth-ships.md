@@ -1,3 +1,4 @@
+# Eighth, Displaying platonic and romantic ships
 
 Similarly to fandoms, we can display a list of all tagged relationships. We can also separate romantic (name/name) and platonic (name & name) relationships. We can also create a column to display only the primary romantic (or platonic) relationship.
 
