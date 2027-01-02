@@ -1,4 +1,13 @@
-# First, The starting point
+---
+layout: default
+title: "First, The starting point"
+subtitle: "Fetch new chapters for a story you've already downloaded"
+permalink: /chapters/first-starting-point/
+previous: {label: "Introduction", url: "/chapters/intro/"}
+next: {label: "Second", url: "/chapters/Second-basics/"}
+---
+
+## First, The starting point
 
 Just to get us off on the right foot, let’s look at the starting point. I am starting with a new empty library.
 
