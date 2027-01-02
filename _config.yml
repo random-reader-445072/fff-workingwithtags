@@ -5,7 +5,6 @@ repo_url: "https://github.com/random-reader-445072/fff-workingwithtags"
 description: "Manipulating AO3 data into Calibre custom colums using the FanFicFare plugin"
 baseurl: "/fff-workingwithtags"
 url: "https://random-reader-445072.github.io"
-theme: minima
 
 markdown: kramdown
 permalink: /:title
