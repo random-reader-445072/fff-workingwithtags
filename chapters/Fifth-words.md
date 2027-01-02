@@ -4,14 +4,7 @@ Let’s start with a few simple ones like: Words, Chapters, Status, and the vari
 
 Create the custom columns that you wish to have visible.
 
-| Lookup Name | Display Name | Type |
-| --- | --- | --- |
-|col_words|Words|Integers; Set “Format for numbers” to: {0:,}|
-|col_chapters|Chapters|Text, column shown in the Tag browser|
-|col_status|Status|Text, but with a fixed set of permitted values; Set “Values” to: Completed,In-Progress|
-|col_pubdate|Published|Date (by default, dates will be displayed as dd MMM yyyy; change to your preference)|
-|col_updated|Last Updated|Date|
-|col_downloaded|Download Date|Date|
+<p align="center"><img src="../_attachments/Fifth-00-table.png" /></p>
 
 <br>
 <br>
