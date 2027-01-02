@@ -1,7 +1,3 @@
----
-layout: default
-title: "First, The starting point"
----
 
 ## First, The starting point
 
