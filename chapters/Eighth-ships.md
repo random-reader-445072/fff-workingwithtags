@@ -49,15 +49,19 @@ The setting we are adding is: include_metadata_pre: and we will have 2 lines und
 
 <p align="center"><img src="../_attachments/Eighth-06-splitondivider.png" /></p>
 
-> <font color="#0070c0">Info: So what is going on here?</font>
-> 
-> <font color="#0070c0">Some of this is similar to what we did with fff_shortfan. In the first picture, in the add_to_extra_valid_entries line, we are defining that 2 new data sets exist. 
-> 
-> The include_in_fff_romantic/platonic lines tell FFF that these data sets will use the “ships” metadata. 
-> 
-> The keep_in_order_fff_romantic/platonic lines tell FFF to keep the data in AO3’s original order while we are using it.</font>
-> 
-> <font color="#0070c0">Finally, the include _metadata_pre lines tell FFF that fff_romantic values will include strings that contain “/” and fff_platonic values will include “&”.</font>
+<hr class="colored-rule">
+
+> Info: So what is going on here?<br>
+> <br>
+> Some of this is similar to what we did with fff_shortfan. In the first picture, in the add_to_extra_valid_entries line, we are defining that 2 new data sets exist.<br> 
+> <br>
+> The include_in_fff_romantic/platonic lines tell FFF that these data sets will use the “ships” metadata.<br>
+> <br>
+> The keep_in_order_fff_romantic/platonic lines tell FFF to keep the data in AO3’s original order while we are using it.<br>
+> <br>
+> Finally, the include _metadata_pre lines tell FFF that fff_romantic values will include strings that contain “/” and fff_platonic values will include “&”.<br>
+
+<hr class="colored-rule">
 <br><br>
 Fourth, we add the lines to send the fff_romantic and fff_platonic data to our custom_columns_settings.
 
@@ -99,17 +103,19 @@ A new line is also necessary for this data. To this point, the data in fff_mains
 
 <p align="center"><img src="../_attachments/Eighth-13-mainshiplist.png" /></p>
 
-<hr>
-<font color="#0070c0">Info: How this works.</font>
-<br><br>
-<font color="#0070c0">First, we are specifying to evaluate the fff_mainship data in a list format. Then we are defining our pattern for matching. (.+?) = capturing a group that contains any character repeated at least once; (?:\, .*) = a non-capturing group (ie., we don’t want it) that starts with a comma (preceded by the \ since “,” is a special character) followed by a space and then any character repeated any number of times.</font>
-<br><br>
-<font color="#0070c0">Example: let’s say our list (which still includes all romantic ships at this point) is this: Buffy/Angel, Willow/Oz, Xander/Cordelia, Willow/Tara</font>
-<br><br>
-<font color="#0070c0">Our capturing group (.+?) = Buffy/Angel and our non-capturing group (?:\, .*) = , Willow/Oz, Xander/Cordelia, Willow/Tara. This is because our non-capturing group, the data we don’t want, will start with the first “,” found.</font>
-<br><br>
-<font color="#0070c0">Finally, the => \1 says we are replacing the entire original data of fff_mainship with just the first captured group, ie., Buffy/Angel.</font>
-<hr>
+<hr class="colored-rule">
+
+> Info: How this works.<br>
+> <br>
+> First, we are specifying to evaluate the fff_mainship data in a list format. Then we are defining our pattern for matching. (.+?) = capturing a group that contains any character repeated at least once; (?\:\, \.\*) = a non-capturing group (ie., we don’t want it) that starts with a comma (preceded by the \ since “,” is a special character) followed by a space and then any character repeated any number of times.<br>
+> <br>
+> Example: let’s say our list (which still includes all romantic ships at this point) is this: Buffy/Angel, Willow/Oz, Xander/Cordelia, Willow/Tara<br>
+> <br>
+> Our capturing group (.+?) = Buffy/Angel and our non-capturing group (?:\, .*) = , Willow/Oz, Xander/Cordelia, Willow/Tara. This is because our non-capturing group, the data we don’t want, will start with the first “,” found.<br>
+> <br>
+> Finally, the => \1 says we are replacing the entire original data of fff_mainship with just the first captured group, ie., Buffy/Angel.<br>
+
+<hr class="colored-rule">
 
 And finally we add lines to the custom_columns_settings for fff_mainship.
 
