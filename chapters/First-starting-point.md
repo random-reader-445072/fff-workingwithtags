@@ -1,10 +1,6 @@
 ---
 layout: default
 title: "First, The starting point"
-subtitle: "Fetch new chapters for a story you've already downloaded"
-permalink: /chapters/first-starting-point/
-previous: {label: "Introduction", url: "/chapters/intro/"}
-next: {label: "Second", url: "/chapters/Second-basics/"}
 ---
 
 ## First, The starting point
