@@ -4,9 +4,14 @@
 
 @import "{{ site.theme }}";
 
+/* Wrapper */
+.wrapper {
+  width:1960px;
+}
+
 /* Section - for main page content */
 section {
-  width:800px;
+  width:1600px;
   float:right;
   padding-bottom:50px;
 }
