@@ -4,6 +4,11 @@
 
 @import "{{ site.theme }}";
 
+.inner {
+  width: 1280px;
+  margin: 0 auto;
+}
+
 .colored-rule {
   height: 3px;
   background-color: #1E90FF;
