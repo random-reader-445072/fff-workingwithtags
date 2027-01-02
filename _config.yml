@@ -17,11 +17,35 @@ exclude:
  - _posts
  
 # remote_theme: pages-themes/dinky@v0.2.0
-remote_theme: pages-themes/tactile@v0.2.0
+# remote_theme: pages-themes/tactile@v0.2.0
+
+remote_theme: riggraz/no-style-please
 plugins:
 - jekyll-remote-theme
 - jekyll-relative-links
+- jekyll-feed  # for no-style-please
+- jekyll-seo-tag  # for no-style-please
+- jektex  # for no-style-please
 
 relative_links:
   enabled: true
   collections: false
+
+# for no-style-please theme
+theme_config:
+  appearance: "auto" # can be "light", "dark" or "auto"
+  back_home_text: ".." # customize text for homepage link in post layout
+  date_format: "%Y-%m-%d" # customize how date is formatted
+  show_description: false # show blog description in home page
+  lowercase_titles: true # show titles in lowercase in lists
+
+sass:
+  style: compressed
+
+jektex:
+  cache_dir: ".jektex-cache"
+  ignore: ["*.xml"]
+  silent: false
+  macros:
+    - ["\\Q", "\\mathbb{Q}"]
+    - ["\\C", "\\mathbb{C}"]
